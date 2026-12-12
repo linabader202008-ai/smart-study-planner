@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+study_data.json
+study_data.tmp
